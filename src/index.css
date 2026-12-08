@@ -12,11 +12,11 @@ code {
     monospace;
 }
 
-.content
+/*.content
 {
     min-height:calc(100vh - 123px - 60px);
     padding:1.5rem;
-}
+}*/
 .wrap
 {
     max-width:1200px;
