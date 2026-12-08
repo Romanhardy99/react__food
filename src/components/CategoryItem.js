@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import './CategoryItem.css';
 
-function CategoryItem({ props }) {
+function CategoryItem(props) {
     return (
         <div className="card">
             <img src={props.strCategoryThumb} alt={props.strCategory} />

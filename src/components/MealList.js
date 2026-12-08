@@ -5,12 +5,10 @@ function MealList(props) {
     return (
         <div className="category-list">
             {
-                props.meals.map
-                (
-                    meal =>
-                    {
+                props.meals.map(
+                    meal => (
                         <Meal key={meal.idMeal} {...meal} />
-                    }
+                    )
                 )
             }
         </div>

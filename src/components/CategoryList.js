@@ -1,7 +1,7 @@
 import CategoryItem from './CategoryItem';
 import './CategoryList.css';
 
-function CategoryList({ props }) {
+function CategoryList(props) {
     return (
 
         <div className="category-list">
@@ -9,7 +9,7 @@ function CategoryList({ props }) {
                 props.catalog.map
                     (
                         element =>
-                            <CategoryItem key={element.idCategory} props={element} />
+                            <CategoryItem key={element.idCategory} {...element} />
                     )
             }
         </div>
