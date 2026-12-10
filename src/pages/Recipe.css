@@ -1,3 +1,36 @@
-﻿body
-{
+﻿.recipe-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.recipe-brief {
+    width: 50%;
+}
+
+.recipe-image {
+    width: 30%;
+    object-fit: contain;
+    margin: auto auto;
+    object-fit:contain;
+}
+
+table {
+    min-width: 300px;
+    border: solid 2px;
+    width: 80%;
+    margin: 8px auto;
+}
+
+th {
+    text-align: left;
+}
+
+thead > tr > th {
+    padding: 8px;
+}
+
+tbody > tr:nth-child(odd) {
+    background-color: aquamarine;
 }

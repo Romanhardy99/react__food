@@ -6,6 +6,7 @@ function CategoryList(props) {
 
         <div className="category-list">
             {
+                
                 props.catalog.map
                     (
                         element =>
