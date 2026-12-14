@@ -8,7 +8,7 @@ function CategoryItem(props) {
             <h2>{props.strCategory}</h2>
             <p>{props.strCategoryDescription.slice(0, 80)}</p>
             <div className="cardAction">
-                <Link to={`/category/${props.strCategory}`}>Open</Link>
+                <Link to={`category/${props.strCategory}`}>Open</Link>
             </div>
         </div>
     )
